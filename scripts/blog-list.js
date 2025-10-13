@@ -4,7 +4,7 @@ fetch('posts/index.json')
     const container = document.getElementById('posts');
     const buttons = document.querySelectorAll('.tag');
 
-    renderPosts(posts); // 初始渲染
+    renderPosts(posts); // 初始渲染 
 
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
