@@ -64,7 +64,7 @@ app.get('/api/catalog', (_req, res) => {
   res.json(publicCatalog);
 });
 
-app.get('*', (_req, res) => {
+app.get('/{*splat}', (_req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
